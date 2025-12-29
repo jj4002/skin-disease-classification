@@ -1,0 +1,12 @@
+2025-08-21 12:11:12,782 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-08-21 12:11:12,875 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-08-21 12:11:12,894 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-08-21 12:11:12,894 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-08-21 12:11:12,895 - DermaApp - INFO - ✅ Database connected successfully
+2025-08-21 12:11:12,895 - DermaApp - INFO - ✅ Database connected successfully
+2025-08-21 12:11:14,268 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-08-21 12:11:14,351 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-08-21 12:11:14,355 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-08-21 12:11:14,355 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-08-21 12:11:14,355 - DermaApp - INFO - ✅ Database connected successfully
+2025-08-21 12:11:14,355 - DermaApp - INFO - ✅ Database connected successfully

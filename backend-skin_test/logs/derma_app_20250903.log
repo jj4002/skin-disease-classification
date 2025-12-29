@@ -1,0 +1,279 @@
+2025-09-03 07:23:14,021 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 07:23:14,111 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 07:23:14,132 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 07:23:14,132 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 07:23:14,133 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 07:23:14,133 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 07:23:15,474 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 07:23:15,548 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 07:23:15,553 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 07:23:15,553 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 07:23:15,553 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 07:23:15,553 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:46:28,218 - DermaApp - ERROR - ❌ Error loading ViT model: type object 'Config' has no attribute 'MODEL_PATH_VIT'
+2025-09-03 09:46:28,218 - DermaApp - ERROR - ❌ Error loading EfficientNet model: type object 'Config' has no attribute 'MODEL_PATH_EFF'
+2025-09-03 09:46:28,218 - DermaApp - ERROR - ❌ Error loading EfficientNet V2 model: type object 'Config' has no attribute 'MODEL_PATH_EFF_V2'
+2025-09-03 09:46:28,230 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:46:28,230 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:46:28,230 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:46:28,230 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:46:30,018 - DermaApp - ERROR - ❌ Error loading ViT model: type object 'Config' has no attribute 'MODEL_PATH_VIT'
+2025-09-03 09:46:30,018 - DermaApp - ERROR - ❌ Error loading EfficientNet model: type object 'Config' has no attribute 'MODEL_PATH_EFF'
+2025-09-03 09:46:30,018 - DermaApp - ERROR - ❌ Error loading EfficientNet V2 model: type object 'Config' has no attribute 'MODEL_PATH_EFF_V2'
+2025-09-03 09:46:30,021 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:46:30,021 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:46:30,021 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:46:30,021 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:46:40,828 - DermaApp - INFO - File saved: images/upload/d3f0dbbf-7dad-491d-b576-8d64a483cf34_bcc.jpeg
+2025-09-03 09:46:40,828 - DermaApp - INFO - File saved: images/upload/d3f0dbbf-7dad-491d-b576-8d64a483cf34_bcc.jpeg
+2025-09-03 09:46:41,480 - DermaApp - INFO - File saved: images/upload/9c170b86-2fcf-4a0f-81c0-f7ebe5933dbc_bcc.jpeg
+2025-09-03 09:46:41,480 - DermaApp - INFO - File saved: images/upload/9c170b86-2fcf-4a0f-81c0-f7ebe5933dbc_bcc.jpeg
+2025-09-03 09:46:41,947 - DermaApp - INFO - File saved: images/upload/0bfec03a-17a6-4eaf-b4f9-22e2d422bc34_bcc.jpeg
+2025-09-03 09:46:41,947 - DermaApp - INFO - File saved: images/upload/0bfec03a-17a6-4eaf-b4f9-22e2d422bc34_bcc.jpeg
+2025-09-03 09:46:44,104 - DermaApp - INFO - File saved: images/upload/0452287c-dfcb-4486-8608-dcdc5396688e_bcc.jpeg
+2025-09-03 09:46:44,104 - DermaApp - INFO - File saved: images/upload/0452287c-dfcb-4486-8608-dcdc5396688e_bcc.jpeg
+2025-09-03 09:46:44,304 - DermaApp - INFO - File saved: images/upload/886b6705-9227-48f4-a898-06b3f3bb3d44_bcc.jpeg
+2025-09-03 09:46:44,304 - DermaApp - INFO - File saved: images/upload/886b6705-9227-48f4-a898-06b3f3bb3d44_bcc.jpeg
+2025-09-03 09:46:44,498 - DermaApp - INFO - File saved: images/upload/6bf1d99f-8f34-40c3-84e0-e27ca1d842a0_bcc.jpeg
+2025-09-03 09:46:44,498 - DermaApp - INFO - File saved: images/upload/6bf1d99f-8f34-40c3-84e0-e27ca1d842a0_bcc.jpeg
+2025-09-03 09:46:46,528 - DermaApp - INFO - File saved: images/upload/e7edb937-c12f-45ce-8c61-f081252be49c_bcc.jpeg
+2025-09-03 09:46:46,528 - DermaApp - INFO - File saved: images/upload/e7edb937-c12f-45ce-8c61-f081252be49c_bcc.jpeg
+2025-09-03 09:46:47,042 - DermaApp - INFO - File saved: images/upload/b5c9169b-7178-47cf-8079-7f23c79ca3eb_bcc.jpeg
+2025-09-03 09:46:47,042 - DermaApp - INFO - File saved: images/upload/b5c9169b-7178-47cf-8079-7f23c79ca3eb_bcc.jpeg
+2025-09-03 09:46:49,309 - DermaApp - INFO - File saved: images/upload/071f60d2-b56c-4621-b593-b24be8ad7c01_bcc.jpeg
+2025-09-03 09:46:49,309 - DermaApp - INFO - File saved: images/upload/071f60d2-b56c-4621-b593-b24be8ad7c01_bcc.jpeg
+2025-09-03 09:50:37,619 - DermaApp - ERROR - ❌ Error loading ViT model: type object 'Config' has no attribute 'MODEL_PATH_VIT'
+2025-09-03 09:50:37,619 - DermaApp - ERROR - ❌ Error loading EfficientNet model: type object 'Config' has no attribute 'MODEL_PATH_EFF'
+2025-09-03 09:50:37,619 - DermaApp - ERROR - ❌ Error loading EfficientNet V2 model: type object 'Config' has no attribute 'MODEL_PATH_EFF_V2'
+2025-09-03 09:50:37,622 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:50:37,622 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:50:37,622 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:50:37,622 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:51:48,100 - DermaApp - ERROR - ❌ Error loading ViT model: type object 'Config' has no attribute 'MODEL_PATH_VIT'
+2025-09-03 09:51:48,100 - DermaApp - ERROR - ❌ Error loading EfficientNet model: type object 'Config' has no attribute 'MODEL_PATH_EFF'
+2025-09-03 09:51:48,100 - DermaApp - ERROR - ❌ Error loading EfficientNet V2 model: type object 'Config' has no attribute 'MODEL_PATH_EFF_V2'
+2025-09-03 09:51:48,103 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:51:48,103 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:51:48,103 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:51:48,103 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:52:36,617 - DermaApp - INFO - File saved: images/upload/bb2c05e6-52d3-4d4d-9002-b7bb7debde09_bcc.jpeg
+2025-09-03 09:52:36,617 - DermaApp - INFO - File saved: images/upload/bb2c05e6-52d3-4d4d-9002-b7bb7debde09_bcc.jpeg
+2025-09-03 09:52:37,229 - DermaApp - INFO - File saved: images/upload/1acf23d8-8aff-4588-8ba4-4f383d5d6e8a_bcc.jpeg
+2025-09-03 09:52:37,229 - DermaApp - INFO - File saved: images/upload/1acf23d8-8aff-4588-8ba4-4f383d5d6e8a_bcc.jpeg
+2025-09-03 09:52:37,444 - DermaApp - INFO - File saved: images/upload/e3e35e96-ca6a-4592-957c-eba5d2ddb4a0_bcc.jpeg
+2025-09-03 09:52:37,444 - DermaApp - INFO - File saved: images/upload/e3e35e96-ca6a-4592-957c-eba5d2ddb4a0_bcc.jpeg
+2025-09-03 09:52:37,581 - DermaApp - INFO - File saved: images/upload/2947fa57-addc-4096-8cda-6f4783dced56_bcc.jpeg
+2025-09-03 09:52:37,581 - DermaApp - INFO - File saved: images/upload/2947fa57-addc-4096-8cda-6f4783dced56_bcc.jpeg
+2025-09-03 09:52:37,753 - DermaApp - INFO - File saved: images/upload/566594c4-5ac0-4fdd-bd84-42c137090c45_bcc.jpeg
+2025-09-03 09:52:37,753 - DermaApp - INFO - File saved: images/upload/566594c4-5ac0-4fdd-bd84-42c137090c45_bcc.jpeg
+2025-09-03 09:52:37,945 - DermaApp - INFO - File saved: images/upload/a4464884-e7ac-419c-bde9-9ef4a5818004_bcc.jpeg
+2025-09-03 09:52:37,945 - DermaApp - INFO - File saved: images/upload/a4464884-e7ac-419c-bde9-9ef4a5818004_bcc.jpeg
+2025-09-03 09:53:16,297 - DermaApp - INFO - File saved: images/upload/c9da6d60-5d5d-425e-bba6-43806d72289c_ISIC_0073313.jpg
+2025-09-03 09:53:16,297 - DermaApp - INFO - File saved: images/upload/c9da6d60-5d5d-425e-bba6-43806d72289c_ISIC_0073313.jpg
+2025-09-03 09:53:16,998 - DermaApp - INFO - File saved: images/upload/83dc0eb4-84e0-440f-9508-d8f9464c611f_ISIC_0073313.jpg
+2025-09-03 09:53:16,998 - DermaApp - INFO - File saved: images/upload/83dc0eb4-84e0-440f-9508-d8f9464c611f_ISIC_0073313.jpg
+2025-09-03 09:53:17,182 - DermaApp - INFO - File saved: images/upload/a7e7ad8b-2562-420b-8e28-89f33d338742_ISIC_0073313.jpg
+2025-09-03 09:53:17,182 - DermaApp - INFO - File saved: images/upload/a7e7ad8b-2562-420b-8e28-89f33d338742_ISIC_0073313.jpg
+2025-09-03 09:53:17,345 - DermaApp - INFO - File saved: images/upload/9b5953dd-037b-4b44-aa81-71568478fbfe_ISIC_0073313.jpg
+2025-09-03 09:53:17,345 - DermaApp - INFO - File saved: images/upload/9b5953dd-037b-4b44-aa81-71568478fbfe_ISIC_0073313.jpg
+2025-09-03 09:53:17,497 - DermaApp - INFO - File saved: images/upload/4a50ce5a-2913-4b49-b907-83bca041a44e_ISIC_0073313.jpg
+2025-09-03 09:53:17,497 - DermaApp - INFO - File saved: images/upload/4a50ce5a-2913-4b49-b907-83bca041a44e_ISIC_0073313.jpg
+2025-09-03 09:56:58,868 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 09:56:58,977 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 09:56:59,073 - DermaApp - INFO - ✅ EfficientNet V2 model loaded successfully
+2025-09-03 09:56:59,079 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:56:59,079 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:56:59,079 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:56:59,079 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:57:09,660 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 09:57:09,767 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 09:57:09,852 - DermaApp - INFO - ✅ EfficientNet V2 model loaded successfully
+2025-09-03 09:57:09,858 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:57:09,858 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:57:09,858 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:57:09,858 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:57:33,341 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 09:57:33,448 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 09:57:33,453 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:57:33,453 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:57:33,454 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:57:33,454 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:57:37,450 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 09:57:37,536 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 09:57:37,542 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:57:37,542 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 09:57:37,542 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:57:37,542 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 09:57:58,491 - DermaApp - INFO - File saved: images/upload/785d3bcb-1a1c-4b57-9171-7af671250d14_ISIC_0087243.jpg
+2025-09-03 09:57:58,491 - DermaApp - INFO - File saved: images/upload/785d3bcb-1a1c-4b57-9171-7af671250d14_ISIC_0087243.jpg
+2025-09-03 09:57:58,996 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 09:57:58,996 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 09:57:59,759 - DermaApp - INFO - File saved: images/upload/9d9dddcb-0a54-4c96-9a9a-afed95e9fabb_ISIC_0087243.jpg
+2025-09-03 09:57:59,759 - DermaApp - INFO - File saved: images/upload/9d9dddcb-0a54-4c96-9a9a-afed95e9fabb_ISIC_0087243.jpg
+2025-09-03 09:58:00,162 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 09:58:00,162 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:02:25,065 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:02:25,165 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 10:02:25,177 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:02:25,177 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:02:25,177 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:02:25,177 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:02:26,551 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:02:26,631 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 10:02:26,635 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:02:26,635 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:02:26,636 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:02:26,636 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:02:39,581 - DermaApp - INFO - File saved: images/upload/7f99ba40-3cb4-4195-aeea-e16f39e6f472_ISIC_0077586.jpg
+2025-09-03 10:02:39,581 - DermaApp - INFO - File saved: images/upload/7f99ba40-3cb4-4195-aeea-e16f39e6f472_ISIC_0077586.jpg
+2025-09-03 10:02:39,882 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:02:39,882 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:02:40,654 - DermaApp - INFO - File saved: images/upload/f218d7de-4ae7-4ef8-8e00-e83bd41dd32d_ISIC_0077586.jpg
+2025-09-03 10:02:40,654 - DermaApp - INFO - File saved: images/upload/f218d7de-4ae7-4ef8-8e00-e83bd41dd32d_ISIC_0077586.jpg
+2025-09-03 10:02:40,868 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:02:40,868 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:02:41,012 - DermaApp - INFO - File saved: images/upload/eeeacd16-747d-459b-855b-c9b304d785d3_ISIC_0077586.jpg
+2025-09-03 10:02:41,012 - DermaApp - INFO - File saved: images/upload/eeeacd16-747d-459b-855b-c9b304d785d3_ISIC_0077586.jpg
+2025-09-03 10:02:41,218 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:02:41,218 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:02:41,643 - DermaApp - INFO - File saved: images/upload/9db763d8-5b1a-413d-97ba-24f62cfbc21a_ISIC_0077586.jpg
+2025-09-03 10:02:41,643 - DermaApp - INFO - File saved: images/upload/9db763d8-5b1a-413d-97ba-24f62cfbc21a_ISIC_0077586.jpg
+2025-09-03 10:02:41,851 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:02:41,851 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:03:24,172 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:03:24,275 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 10:03:24,280 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:03:24,280 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:03:24,280 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:03:24,280 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:03:57,938 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:03:58,053 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 10:03:58,061 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:03:58,061 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:03:58,061 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:03:58,061 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:04:06,113 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:04:06,196 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 10:04:06,273 - DermaApp - INFO - ✅ EfficientNet V2 model loaded successfully
+2025-09-03 10:04:06,278 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:04:06,278 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:04:06,278 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:04:06,278 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:04:08,503 - DermaApp - INFO - File saved: images/upload/adf73cea-8963-40be-a1aa-a49c6ca0e98a_ISIC_0077586.jpg
+2025-09-03 10:04:08,503 - DermaApp - INFO - File saved: images/upload/adf73cea-8963-40be-a1aa-a49c6ca0e98a_ISIC_0077586.jpg
+2025-09-03 10:05:55,136 - DermaApp - INFO - File saved: images/upload/35e00461-c8c9-480a-9d4c-3fd6b2e47d93_ISIC_0088167.jpg
+2025-09-03 10:05:55,136 - DermaApp - INFO - File saved: images/upload/35e00461-c8c9-480a-9d4c-3fd6b2e47d93_ISIC_0088167.jpg
+2025-09-03 10:11:10,803 - DermaApp - INFO - File saved: images/upload/678e8fc3-730e-4197-af4d-2ccecce8794e_AK_0042.jpg
+2025-09-03 10:11:10,803 - DermaApp - INFO - File saved: images/upload/678e8fc3-730e-4197-af4d-2ccecce8794e_AK_0042.jpg
+2025-09-03 10:11:28,431 - DermaApp - INFO - File saved: images/upload/d5f981d4-ff97-40f3-855e-88c9136d018b_AK_0452.jpg
+2025-09-03 10:11:28,431 - DermaApp - INFO - File saved: images/upload/d5f981d4-ff97-40f3-855e-88c9136d018b_AK_0452.jpg
+2025-09-03 10:12:31,497 - DermaApp - INFO - File saved: images/upload/b49cebb3-6abd-4411-b8cf-19289270fef0_AK_0519.jpg
+2025-09-03 10:12:31,497 - DermaApp - INFO - File saved: images/upload/b49cebb3-6abd-4411-b8cf-19289270fef0_AK_0519.jpg
+2025-09-03 10:13:32,740 - DermaApp - INFO - File saved: images/upload/27b87a7c-dc8a-4d65-870c-8f565061ec86_AK_0001.jpg
+2025-09-03 10:13:32,740 - DermaApp - INFO - File saved: images/upload/27b87a7c-dc8a-4d65-870c-8f565061ec86_AK_0001.jpg
+2025-09-03 10:15:17,557 - DermaApp - INFO - File saved: images/upload/daa149f3-2385-4660-a1bc-cbd1e4d3cb84_AK_0050.jpg
+2025-09-03 10:15:17,557 - DermaApp - INFO - File saved: images/upload/daa149f3-2385-4660-a1bc-cbd1e4d3cb84_AK_0050.jpg
+2025-09-03 10:16:32,641 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:16:32,751 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 10:16:32,758 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:16:32,758 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:16:32,758 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:16:32,758 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:16:41,920 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:16:42,012 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 10:16:42,017 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:16:42,017 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:16:42,017 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:16:42,017 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:30:37,000 - DermaApp - INFO - File saved: images/upload/144e737c-7427-4e8d-8256-b0370618a685_bg2.jpg
+2025-09-03 10:30:37,000 - DermaApp - INFO - File saved: images/upload/144e737c-7427-4e8d-8256-b0370618a685_bg2.jpg
+2025-09-03 10:30:37,310 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:30:37,310 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:30:39,661 - DermaApp - INFO - File saved: images/upload/b0965736-f7e6-4cb5-b81b-78c15069aafb_bg2.jpg
+2025-09-03 10:30:39,661 - DermaApp - INFO - File saved: images/upload/b0965736-f7e6-4cb5-b81b-78c15069aafb_bg2.jpg
+2025-09-03 10:30:39,940 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:30:39,940 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:31:09,259 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:31:09,360 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 10:31:09,366 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:31:09,366 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:31:09,366 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:31:09,366 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:31:10,960 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:31:11,041 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 10:31:11,046 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:31:11,046 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:31:11,046 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:31:11,046 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:31:34,831 - DermaApp - INFO - File saved: images/upload/35d82305-6142-4a4b-af3e-6cfc5f89396c_bg1.jpg
+2025-09-03 10:31:34,831 - DermaApp - INFO - File saved: images/upload/35d82305-6142-4a4b-af3e-6cfc5f89396c_bg1.jpg
+2025-09-03 10:31:35,141 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:31:35,141 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:31:35,915 - DermaApp - INFO - File saved: images/upload/0c57ed9a-2ea3-447b-97a6-1fdf71ebbf6a_bg1.jpg
+2025-09-03 10:31:35,915 - DermaApp - INFO - File saved: images/upload/0c57ed9a-2ea3-447b-97a6-1fdf71ebbf6a_bg1.jpg
+2025-09-03 10:31:36,213 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:31:36,213 - DermaApp - ERROR - Error in diagnose_image: Circular reference detected
+2025-09-03 10:32:12,050 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:32:12,136 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 10:32:12,141 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:32:12,141 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:32:12,141 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:32:12,141 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:34:41,088 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:34:41,177 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 10:34:41,182 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:34:41,182 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:34:41,182 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:34:41,182 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:35:06,786 - DermaApp - ERROR - ❌ Error loading ViT model: type object 'Config' has no attribute 'MODEL_PATH_VIT'
+2025-09-03 10:35:06,877 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-09-03 10:35:06,880 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:35:06,880 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:35:06,880 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:35:06,880 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:35:13,667 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:35:13,667 - DermaApp - ERROR - ❌ Error loading EfficientNet model: ❌ Không tìm thấy mô hình EfficientNet tại: /Users/hanggiathinh/Desktop/WorkSpace/skin_disease_web/backend-skin_test/src/utils/../model/best_effnetb4_balanced.pth
+2025-09-03 10:35:13,671 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:35:13,671 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:35:13,671 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:35:13,671 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:35:19,544 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:35:19,544 - DermaApp - ERROR - ❌ Error loading EfficientNet model: ❌ Không tìm thấy mô hình EfficientNet tại: /Users/hanggiathinh/Desktop/WorkSpace/skin_disease_web/backend-skin_test/src/utils/../model/best_effnetb4_balanced.pth
+2025-09-03 10:35:19,548 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:35:19,548 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:35:19,548 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:35:19,548 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:35:23,206 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:35:23,206 - DermaApp - ERROR - ❌ Error loading EfficientNet model: ❌ Không tìm thấy mô hình EfficientNet tại: /Users/hanggiathinh/Desktop/WorkSpace/skin_disease_web/backend-skin_test/src/utils/../model/best_effnetb4_balanced.pth
+2025-09-03 10:35:23,209 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:35:23,209 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:35:23,210 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:35:23,210 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:35:27,612 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:35:27,612 - DermaApp - ERROR - ❌ Error loading EfficientNet model: ❌ Không tìm thấy mô hình EfficientNet tại: /Users/hanggiathinh/Desktop/WorkSpace/skin_disease_web/backend-skin_test/src/utils/../model/best_effnetb4_balanced.pth
+2025-09-03 10:35:27,616 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:35:27,616 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:35:27,616 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:35:27,616 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:35:33,776 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:35:33,777 - DermaApp - ERROR - ❌ Error loading EfficientNet model: ❌ Không tìm thấy mô hình EfficientNet tại: /Users/hanggiathinh/Desktop/WorkSpace/skin_disease_web/backend-skin_test/src/utils/../model/best_effnetb4_balanced.pth
+2025-09-03 10:35:33,929 - DermaApp - INFO - ✅ EfficientNet V2 model loaded successfully
+2025-09-03 10:35:33,932 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:35:33,932 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:35:33,932 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:35:33,932 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:35:50,303 - DermaApp - INFO - File saved: images/upload/98432f3a-d326-457a-b767-cf6bd8ec421e_bcc.jpeg
+2025-09-03 10:35:50,303 - DermaApp - INFO - File saved: images/upload/98432f3a-d326-457a-b767-cf6bd8ec421e_bcc.jpeg
+2025-09-03 10:37:11,357 - DermaApp - INFO - File saved: images/upload/2f9b9ee6-bc90-41ca-b697-f61d15e6d5b4_AK_0005.jpg
+2025-09-03 10:37:11,357 - DermaApp - INFO - File saved: images/upload/2f9b9ee6-bc90-41ca-b697-f61d15e6d5b4_AK_0005.jpg
+2025-09-03 10:37:42,872 - DermaApp - INFO - File saved: images/upload/cd1e03f1-562b-49f4-bc20-8b5940a100f9_AK_0011.jpg
+2025-09-03 10:37:42,872 - DermaApp - INFO - File saved: images/upload/cd1e03f1-562b-49f4-bc20-8b5940a100f9_AK_0011.jpg
+2025-09-03 10:39:09,255 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-09-03 10:39:09,255 - DermaApp - ERROR - ❌ Error loading EfficientNet model: ❌ Không tìm thấy mô hình EfficientNet tại: /Users/hanggiathinh/Desktop/WorkSpace/skin_disease_web/backend-skin_test/src/utils/../model/best_effnetb4_balanced.pth
+2025-09-03 10:39:09,405 - DermaApp - INFO - ✅ EfficientNet V2 model loaded successfully
+2025-09-03 10:39:09,408 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:39:09,408 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-09-03 10:39:09,408 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-03 10:39:09,408 - DermaApp - INFO - ✅ Database connected successfully
+2025-09-04 11:19:21,757 - DermaApp - INFO - File saved: images/upload/fcb7afdc-9f58-4842-a8ae-a45d9294c72d_AK_0008.jpg
+2025-09-04 11:19:21,757 - DermaApp - INFO - File saved: images/upload/fcb7afdc-9f58-4842-a8ae-a45d9294c72d_AK_0008.jpg

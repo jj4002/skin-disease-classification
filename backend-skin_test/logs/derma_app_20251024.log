@@ -1,0 +1,491 @@
+2025-10-24 09:54:13,272 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-10-24 09:54:13,370 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-10-24 09:54:13,591 - DermaApp - ERROR - ❌ Error loading ViT V2 model: ❌ Lỗi khi tải mô hình ViT: Error(s) in loading state_dict for VisionTransformer:
+	size mismatch for head.weight: copying a param with shape torch.Size([6, 384]) from checkpoint, the shape in current model is torch.Size([7, 384]).
+	size mismatch for head.bias: copying a param with shape torch.Size([6]) from checkpoint, the shape in current model is torch.Size([7]).
+2025-10-24 09:54:13,670 - DermaApp - ERROR - ❌ Error loading EfficientNet Main model: ❌ Lỗi khi tải mô hình EfficientNet: Error(s) in loading state_dict for EfficientNet:
+	size mismatch for _fc.weight: copying a param with shape torch.Size([6, 1792]) from checkpoint, the shape in current model is torch.Size([7, 1792]).
+	size mismatch for _fc.bias: copying a param with shape torch.Size([6]) from checkpoint, the shape in current model is torch.Size([7]).
+2025-10-24 09:54:13,680 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 09:54:13,680 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 09:54:13,680 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 09:54:13,680 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 10:26:51,548 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-10-24 10:26:51,680 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-10-24 10:26:51,913 - DermaApp - ERROR - ❌ Error loading ViT V2 model: ❌ Lỗi khi tải mô hình ViT: Error(s) in loading state_dict for VisionTransformer:
+	size mismatch for head.weight: copying a param with shape torch.Size([6, 384]) from checkpoint, the shape in current model is torch.Size([7, 384]).
+	size mismatch for head.bias: copying a param with shape torch.Size([6]) from checkpoint, the shape in current model is torch.Size([7]).
+2025-10-24 10:26:52,008 - DermaApp - ERROR - ❌ Error loading EfficientNet Main model: ❌ Lỗi khi tải mô hình EfficientNet: Error(s) in loading state_dict for EfficientNet:
+	size mismatch for _fc.weight: copying a param with shape torch.Size([6, 1792]) from checkpoint, the shape in current model is torch.Size([7, 1792]).
+	size mismatch for _fc.bias: copying a param with shape torch.Size([6]) from checkpoint, the shape in current model is torch.Size([7]).
+2025-10-24 10:26:52,029 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 10:26:52,029 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 10:26:52,030 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 10:26:52,030 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 10:26:53,339 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-10-24 10:26:53,431 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-10-24 10:26:53,679 - DermaApp - ERROR - ❌ Error loading ViT V2 model: ❌ Lỗi khi tải mô hình ViT: Error(s) in loading state_dict for VisionTransformer:
+	size mismatch for head.weight: copying a param with shape torch.Size([6, 384]) from checkpoint, the shape in current model is torch.Size([7, 384]).
+	size mismatch for head.bias: copying a param with shape torch.Size([6]) from checkpoint, the shape in current model is torch.Size([7]).
+2025-10-24 10:26:53,763 - DermaApp - ERROR - ❌ Error loading EfficientNet Main model: ❌ Lỗi khi tải mô hình EfficientNet: Error(s) in loading state_dict for EfficientNet:
+	size mismatch for _fc.weight: copying a param with shape torch.Size([6, 1792]) from checkpoint, the shape in current model is torch.Size([7, 1792]).
+	size mismatch for _fc.bias: copying a param with shape torch.Size([6]) from checkpoint, the shape in current model is torch.Size([7]).
+2025-10-24 10:26:53,768 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 10:26:53,768 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 10:26:53,768 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 10:26:53,768 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 10:27:26,994 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-10-24 10:27:27,084 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-10-24 10:27:27,307 - DermaApp - ERROR - ❌ Error loading ViT V2 model: ❌ Lỗi khi tải mô hình ViT: Error(s) in loading state_dict for VisionTransformer:
+	size mismatch for head.weight: copying a param with shape torch.Size([6, 384]) from checkpoint, the shape in current model is torch.Size([7, 384]).
+	size mismatch for head.bias: copying a param with shape torch.Size([6]) from checkpoint, the shape in current model is torch.Size([7]).
+2025-10-24 10:27:27,388 - DermaApp - ERROR - ❌ Error loading EfficientNet Main model: ❌ Lỗi khi tải mô hình EfficientNet: Error(s) in loading state_dict for EfficientNet:
+	size mismatch for _fc.weight: copying a param with shape torch.Size([6, 1792]) from checkpoint, the shape in current model is torch.Size([7, 1792]).
+	size mismatch for _fc.bias: copying a param with shape torch.Size([6]) from checkpoint, the shape in current model is torch.Size([7]).
+2025-10-24 10:27:27,394 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 10:27:27,394 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 10:27:27,394 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 10:27:27,394 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 10:27:52,582 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-10-24 10:27:52,685 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-10-24 10:27:52,963 - DermaApp - INFO - ✅ ViT V2 model loaded successfully
+2025-10-24 10:27:53,072 - DermaApp - INFO - ✅ EfficientNet Main model loaded successfully
+2025-10-24 10:27:53,079 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 10:27:53,079 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 10:27:53,079 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 10:27:53,079 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 10:29:40,697 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-10-24 10:29:40,794 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-10-24 10:29:41,021 - DermaApp - INFO - ✅ ViT V2 model loaded successfully
+2025-10-24 10:29:41,112 - DermaApp - INFO - ✅ EfficientNet Main model loaded successfully
+2025-10-24 10:29:41,117 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 10:29:41,117 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 10:29:41,117 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 10:29:41,117 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 10:39:08,239 - DermaApp - INFO - File saved: images/upload/24e0f1eb-5fbf-40f5-97f4-5acddfb52b59_nv_ISIC_0073073.jpg
+2025-10-24 10:39:08,239 - DermaApp - INFO - File saved: images/upload/24e0f1eb-5fbf-40f5-97f4-5acddfb52b59_nv_ISIC_0073073.jpg
+2025-10-24 10:39:08,241 - DermaApp - INFO - Using model: efficientnet_new
+2025-10-24 10:39:08,241 - DermaApp - INFO - Using model: efficientnet_new
+2025-10-24 10:39:08,622 - DermaApp - INFO - ✅ Model efficientnet_new thành công: mel - 38.12%
+2025-10-24 10:39:08,622 - DermaApp - INFO - ✅ Model efficientnet_new thành công: mel - 38.12%
+2025-10-24 10:39:53,017 - DermaApp - INFO - File saved: images/upload/707fc675-9642-43af-9781-e9d53a637ef3_nv_ISIC_0073073.jpg
+2025-10-24 10:39:53,017 - DermaApp - INFO - File saved: images/upload/707fc675-9642-43af-9781-e9d53a637ef3_nv_ISIC_0073073.jpg
+2025-10-24 10:39:53,017 - DermaApp - INFO - Using model: vit_new
+2025-10-24 10:39:53,017 - DermaApp - INFO - Using model: vit_new
+2025-10-24 10:39:53,116 - DermaApp - INFO - ✅ Model vit_new thành công: bcc - 96.93%
+2025-10-24 10:39:53,116 - DermaApp - INFO - ✅ Model vit_new thành công: bcc - 96.93%
+2025-10-24 10:40:10,006 - DermaApp - INFO - File saved: images/upload/a9f74b6e-f358-4415-89ad-1788f5dda607_nv_ISIC_0073073.jpg
+2025-10-24 10:40:10,006 - DermaApp - INFO - File saved: images/upload/a9f74b6e-f358-4415-89ad-1788f5dda607_nv_ISIC_0073073.jpg
+2025-10-24 10:40:10,006 - DermaApp - INFO - Using model: efficientnet_new
+2025-10-24 10:40:10,006 - DermaApp - INFO - Using model: efficientnet_new
+2025-10-24 10:40:10,357 - DermaApp - INFO - ✅ Model efficientnet_new thành công: mel - 38.12%
+2025-10-24 10:40:10,357 - DermaApp - INFO - ✅ Model efficientnet_new thành công: mel - 38.12%
+2025-10-24 10:40:22,692 - DermaApp - INFO - File saved: images/upload/019b521f-b633-4d58-ae62-8452c670f8f4_nv_ISIC_0073057.jpg
+2025-10-24 10:40:22,692 - DermaApp - INFO - File saved: images/upload/019b521f-b633-4d58-ae62-8452c670f8f4_nv_ISIC_0073057.jpg
+2025-10-24 10:40:22,692 - DermaApp - INFO - Using model: vit
+2025-10-24 10:40:22,692 - DermaApp - INFO - Using model: vit
+2025-10-24 10:40:22,776 - DermaApp - INFO - ✅ Model vit thành công: mel - 99.95%
+2025-10-24 10:40:22,776 - DermaApp - INFO - ✅ Model vit thành công: mel - 99.95%
+2025-10-24 10:40:41,287 - DermaApp - INFO - File saved: images/upload/6c5051d8-e560-40bd-8202-1c8b6cb40879_AK_0005.jpg
+2025-10-24 10:40:41,287 - DermaApp - INFO - File saved: images/upload/6c5051d8-e560-40bd-8202-1c8b6cb40879_AK_0005.jpg
+2025-10-24 10:40:41,288 - DermaApp - INFO - Using model: vit
+2025-10-24 10:40:41,288 - DermaApp - INFO - Using model: vit
+2025-10-24 10:40:41,361 - DermaApp - INFO - ✅ Model vit thành công: akiec - 98.15%
+2025-10-24 10:40:41,361 - DermaApp - INFO - ✅ Model vit thành công: akiec - 98.15%
+2025-10-24 10:41:52,936 - DermaApp - INFO - File saved: images/upload/6f3ca8d6-d2a1-4229-aae9-08b5dcdc6433_mel_ISIC_0069573.jpg
+2025-10-24 10:41:52,936 - DermaApp - INFO - File saved: images/upload/6f3ca8d6-d2a1-4229-aae9-08b5dcdc6433_mel_ISIC_0069573.jpg
+2025-10-24 10:41:52,936 - DermaApp - INFO - Using model: vit
+2025-10-24 10:41:52,936 - DermaApp - INFO - Using model: vit
+2025-10-24 10:41:53,012 - DermaApp - INFO - ✅ Model vit thành công: mel - 100.0%
+2025-10-24 10:41:53,012 - DermaApp - INFO - ✅ Model vit thành công: mel - 100.0%
+2025-10-24 10:41:58,157 - DermaApp - INFO - File saved: images/upload/ca431a70-c1a8-425c-bfc7-62a869f909ed_mel_ISIC_0069573.jpg
+2025-10-24 10:41:58,157 - DermaApp - INFO - File saved: images/upload/ca431a70-c1a8-425c-bfc7-62a869f909ed_mel_ISIC_0069573.jpg
+2025-10-24 10:41:58,158 - DermaApp - INFO - Using model: efficientnet
+2025-10-24 10:41:58,158 - DermaApp - INFO - Using model: efficientnet
+2025-10-24 10:41:58,515 - DermaApp - INFO - ✅ Model efficientnet thành công: mel - 100.0%
+2025-10-24 10:41:58,515 - DermaApp - INFO - ✅ Model efficientnet thành công: mel - 100.0%
+2025-10-24 10:42:02,373 - DermaApp - INFO - File saved: images/upload/d9144c1b-55d0-4e62-9f4e-29495658b40a_mel_ISIC_0069573.jpg
+2025-10-24 10:42:02,373 - DermaApp - INFO - File saved: images/upload/d9144c1b-55d0-4e62-9f4e-29495658b40a_mel_ISIC_0069573.jpg
+2025-10-24 10:42:02,373 - DermaApp - INFO - Using model: vit_new
+2025-10-24 10:42:02,373 - DermaApp - INFO - Using model: vit_new
+2025-10-24 10:42:02,454 - DermaApp - INFO - ✅ Model vit_new thành công: mel - 100.0%
+2025-10-24 10:42:02,454 - DermaApp - INFO - ✅ Model vit_new thành công: mel - 100.0%
+2025-10-24 10:42:05,668 - DermaApp - INFO - File saved: images/upload/ded992a6-6af0-4206-a3cd-f8139e960474_mel_ISIC_0069573.jpg
+2025-10-24 10:42:05,668 - DermaApp - INFO - File saved: images/upload/ded992a6-6af0-4206-a3cd-f8139e960474_mel_ISIC_0069573.jpg
+2025-10-24 10:42:05,668 - DermaApp - INFO - Using model: efficientnet_new
+2025-10-24 10:42:05,668 - DermaApp - INFO - Using model: efficientnet_new
+2025-10-24 10:42:06,016 - DermaApp - INFO - ✅ Model efficientnet_new thành công: mel - 58.83%
+2025-10-24 10:42:06,016 - DermaApp - INFO - ✅ Model efficientnet_new thành công: mel - 58.83%
+2025-10-24 10:43:20,352 - DermaApp - INFO - File saved: images/upload/4e17fe36-9d5a-4456-80b2-72523f1527db_mel_ISIC_0053969.jpg
+2025-10-24 10:43:20,352 - DermaApp - INFO - File saved: images/upload/4e17fe36-9d5a-4456-80b2-72523f1527db_mel_ISIC_0053969.jpg
+2025-10-24 10:43:20,352 - DermaApp - INFO - Using model: vit
+2025-10-24 10:43:20,352 - DermaApp - INFO - Using model: vit
+2025-10-24 10:43:20,435 - DermaApp - INFO - ✅ Model vit thành công: mel - 97.52%
+2025-10-24 10:43:20,435 - DermaApp - INFO - ✅ Model vit thành công: mel - 97.52%
+2025-10-24 10:43:25,972 - DermaApp - INFO - File saved: images/upload/e4050d6f-6ae1-4d07-b1d0-c50c64924e26_mel_ISIC_0053969.jpg
+2025-10-24 10:43:25,972 - DermaApp - INFO - File saved: images/upload/e4050d6f-6ae1-4d07-b1d0-c50c64924e26_mel_ISIC_0053969.jpg
+2025-10-24 10:43:25,973 - DermaApp - INFO - Using model: efficientnet
+2025-10-24 10:43:25,973 - DermaApp - INFO - Using model: efficientnet
+2025-10-24 10:43:26,323 - DermaApp - INFO - ✅ Model efficientnet thành công: mel - 100.0%
+2025-10-24 10:43:26,323 - DermaApp - INFO - ✅ Model efficientnet thành công: mel - 100.0%
+2025-10-24 10:46:05,678 - DermaApp - INFO - File saved: images/upload/ad625c94-f9f2-4e7e-a50a-c600b296e59b_nv_ISIC_0035648.jpg
+2025-10-24 10:46:05,678 - DermaApp - INFO - File saved: images/upload/ad625c94-f9f2-4e7e-a50a-c600b296e59b_nv_ISIC_0035648.jpg
+2025-10-24 10:46:05,679 - DermaApp - INFO - Using model: vit
+2025-10-24 10:46:05,679 - DermaApp - INFO - Using model: vit
+2025-10-24 10:46:05,765 - DermaApp - INFO - ✅ Model vit thành công: nv - 99.88%
+2025-10-24 10:46:05,765 - DermaApp - INFO - ✅ Model vit thành công: nv - 99.88%
+2025-10-24 10:46:17,104 - DermaApp - INFO - File saved: images/upload/d3dff4e2-cfa9-4cde-ad52-17bfe57988e9_nv_ISIC_0035648.jpg
+2025-10-24 10:46:17,104 - DermaApp - INFO - File saved: images/upload/d3dff4e2-cfa9-4cde-ad52-17bfe57988e9_nv_ISIC_0035648.jpg
+2025-10-24 10:46:17,104 - DermaApp - INFO - Using model: efficientnet
+2025-10-24 10:46:17,104 - DermaApp - INFO - Using model: efficientnet
+2025-10-24 10:46:17,463 - DermaApp - INFO - ✅ Model efficientnet thành công: nv - 99.99%
+2025-10-24 10:46:17,463 - DermaApp - INFO - ✅ Model efficientnet thành công: nv - 99.99%
+2025-10-24 10:54:35,725 - DermaApp - INFO - File saved: images/upload/77436121-c2c9-4927-80ff-f787f3663467_ad625c94-f9f2-4e7e-a50a-c600b296e59b_nv_ISIC_0035648.jpg
+2025-10-24 10:54:35,725 - DermaApp - INFO - File saved: images/upload/77436121-c2c9-4927-80ff-f787f3663467_ad625c94-f9f2-4e7e-a50a-c600b296e59b_nv_ISIC_0035648.jpg
+2025-10-24 10:54:35,726 - DermaApp - INFO - Using model: vit_new
+2025-10-24 10:54:35,726 - DermaApp - INFO - Using model: vit_new
+2025-10-24 10:54:35,839 - DermaApp - INFO - ✅ Model vit_new thành công: nv - 99.98%
+2025-10-24 10:54:35,839 - DermaApp - INFO - ✅ Model vit_new thành công: nv - 99.98%
+2025-10-24 11:02:08,247 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-10-24 11:02:08,349 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-10-24 11:02:08,576 - DermaApp - INFO - ✅ ViT V2 model loaded successfully
+2025-10-24 11:02:08,665 - DermaApp - INFO - ✅ EfficientNet Main model loaded successfully
+2025-10-24 11:02:08,671 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 11:02:08,671 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 11:02:08,672 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 11:02:08,672 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 11:02:09,814 - DermaApp - INFO - ✅ Vision Transformer model loaded successfully
+2025-10-24 11:02:09,900 - DermaApp - INFO - ✅ EfficientNet model loaded successfully
+2025-10-24 11:02:10,115 - DermaApp - INFO - ✅ ViT V2 model loaded successfully
+2025-10-24 11:02:10,195 - DermaApp - INFO - ✅ EfficientNet Main model loaded successfully
+2025-10-24 11:02:10,200 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 11:02:10,200 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 11:02:10,200 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 11:02:10,200 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 13:44:18,653 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 13:44:18,736 - DermaApp - ERROR - ❌ Error loading EfficientNet Main model: name 'models' is not defined
+2025-10-24 14:18:29,498 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 14:18:29,512 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:18:29,512 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:18:29,512 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:18:29,512 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:22:10,306 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 14:22:10,317 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:22:10,317 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:22:10,317 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:22:10,317 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:22:11,909 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 14:22:11,913 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:22:11,913 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:22:11,913 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:22:11,913 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:23:12,973 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 14:23:12,978 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:23:12,978 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:23:12,978 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:23:12,978 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:23:14,494 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 14:23:14,499 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:23:14,499 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:23:14,499 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:23:14,499 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:28:20,777 - DermaApp - INFO - 🖼️  File uploaded: ac507607-2a99-478d-aaec-0b546a00c401_ak_ISIC_0035287.jpg
+2025-10-24 14:28:20,777 - DermaApp - INFO - 🖼️  File uploaded: ac507607-2a99-478d-aaec-0b546a00c401_ak_ISIC_0035287.jpg
+2025-10-24 14:28:20,778 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:28:20,778 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:28:21,776 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (100.0%)
+2025-10-24 14:28:21,776 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (100.0%)
+2025-10-24 14:28:21,776 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:28:21,776 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:29:58,149 - DermaApp - INFO - 🖼️  File uploaded: 87caa301-3cac-4ee9-bb0e-c67f53f3867b_ak_ISIC_0057049.jpg
+2025-10-24 14:29:58,149 - DermaApp - INFO - 🖼️  File uploaded: 87caa301-3cac-4ee9-bb0e-c67f53f3867b_ak_ISIC_0057049.jpg
+2025-10-24 14:29:58,150 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:29:58,150 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:29:58,976 - DermaApp - INFO - ✅ Ensemble prediction completed: bkl (100.0%)
+2025-10-24 14:29:58,976 - DermaApp - INFO - ✅ Ensemble prediction completed: bkl (100.0%)
+2025-10-24 14:29:58,976 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:29:58,976 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:33:40,825 - DermaApp - INFO - 🖼️  File uploaded: 74b3b8ff-11f4-46e6-9fda-1632d171448e_ak_ISIC_0056862.jpg
+2025-10-24 14:33:40,825 - DermaApp - INFO - 🖼️  File uploaded: 74b3b8ff-11f4-46e6-9fda-1632d171448e_ak_ISIC_0056862.jpg
+2025-10-24 14:33:40,826 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:33:40,826 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:33:41,812 - DermaApp - INFO - ✅ Ensemble prediction completed: bkl (97.89%)
+2025-10-24 14:33:41,812 - DermaApp - INFO - ✅ Ensemble prediction completed: bkl (97.89%)
+2025-10-24 14:33:41,812 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:33:41,812 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:35:59,016 - DermaApp - INFO - 🖼️  File uploaded: 404926e6-da6e-4bfa-8065-9d2f8de1b1be_ak_ISIC_0035553.jpg
+2025-10-24 14:35:59,016 - DermaApp - INFO - 🖼️  File uploaded: 404926e6-da6e-4bfa-8065-9d2f8de1b1be_ak_ISIC_0035553.jpg
+2025-10-24 14:35:59,016 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:35:59,016 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:35:59,918 - DermaApp - ERROR - Ensemble diagnosis error: cannot access local variable 'majority_diagnosis' where it is not associated with a value
+2025-10-24 14:35:59,918 - DermaApp - ERROR - Ensemble diagnosis error: cannot access local variable 'majority_diagnosis' where it is not associated with a value
+2025-10-24 14:36:04,568 - DermaApp - INFO - 🖼️  File uploaded: b810a1d5-2017-4906-9797-eb0a2bbea564_ak_ISIC_0035553.jpg
+2025-10-24 14:36:04,568 - DermaApp - INFO - 🖼️  File uploaded: b810a1d5-2017-4906-9797-eb0a2bbea564_ak_ISIC_0035553.jpg
+2025-10-24 14:36:04,568 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:36:04,568 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:36:05,273 - DermaApp - ERROR - Ensemble diagnosis error: cannot access local variable 'majority_diagnosis' where it is not associated with a value
+2025-10-24 14:36:05,273 - DermaApp - ERROR - Ensemble diagnosis error: cannot access local variable 'majority_diagnosis' where it is not associated with a value
+2025-10-24 14:37:47,738 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 14:37:47,743 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:37:47,743 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:37:47,743 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:37:47,743 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:38:02,495 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 14:38:02,500 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:38:02,500 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:38:02,500 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:38:02,500 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:38:10,628 - DermaApp - INFO - 🖼️  File uploaded: a24739a1-62b0-471f-8c3e-67e38ef8c3a5_ak_ISIC_0035553.jpg
+2025-10-24 14:38:10,628 - DermaApp - INFO - 🖼️  File uploaded: a24739a1-62b0-471f-8c3e-67e38ef8c3a5_ak_ISIC_0035553.jpg
+2025-10-24 14:38:10,630 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:38:10,630 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:38:11,431 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-24 14:38:11,431 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-24 14:38:11,431 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:38:11,431 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:39:07,447 - DermaApp - INFO - 🖼️  File uploaded: 22e55da0-9257-4299-aef7-4821b4d9c83f_ak_ISIC_0062614.jpg
+2025-10-24 14:39:07,447 - DermaApp - INFO - 🖼️  File uploaded: 22e55da0-9257-4299-aef7-4821b4d9c83f_ak_ISIC_0062614.jpg
+2025-10-24 14:39:07,449 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:39:07,449 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:39:08,182 - DermaApp - INFO - ✅ Ensemble prediction completed: bcc (100.0%)
+2025-10-24 14:39:08,182 - DermaApp - INFO - ✅ Ensemble prediction completed: bcc (100.0%)
+2025-10-24 14:39:08,182 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:39:08,182 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:39:17,113 - DermaApp - INFO - 🖼️  File uploaded: d51c1d7c-359f-48a5-becc-4d79023352d0_ak_ISIC_0066514.jpg
+2025-10-24 14:39:17,113 - DermaApp - INFO - 🖼️  File uploaded: d51c1d7c-359f-48a5-becc-4d79023352d0_ak_ISIC_0066514.jpg
+2025-10-24 14:39:17,113 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:39:17,113 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:39:17,937 - DermaApp - INFO - ✅ Ensemble prediction completed: bkl (99.99%)
+2025-10-24 14:39:17,937 - DermaApp - INFO - ✅ Ensemble prediction completed: bkl (99.99%)
+2025-10-24 14:39:17,937 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:39:17,937 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:41:23,523 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 14:41:23,528 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:41:23,528 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:41:23,528 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:41:23,528 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:42:08,650 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 14:42:08,655 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:42:08,655 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:42:08,655 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:42:08,655 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:42:10,162 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 14:42:10,167 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:42:10,167 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:42:10,167 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:42:10,167 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:44:18,138 - DermaApp - INFO - 🖼️  File uploaded: d90144e1-8dca-4a5e-a289-7cd04b5f599e_ak_ISIC_0055761.jpg
+2025-10-24 14:44:18,138 - DermaApp - INFO - 🖼️  File uploaded: d90144e1-8dca-4a5e-a289-7cd04b5f599e_ak_ISIC_0055761.jpg
+2025-10-24 14:44:18,140 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:44:18,140 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:44:18,964 - DermaApp - INFO - ✅ Ensemble prediction completed: bcc (100.0%)
+2025-10-24 14:44:18,964 - DermaApp - INFO - ✅ Ensemble prediction completed: bcc (100.0%)
+2025-10-24 14:44:18,964 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:44:18,964 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:45:08,749 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 14:45:08,755 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:45:08,755 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 14:45:08,755 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:45:08,755 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 14:55:26,511 - DermaApp - INFO - 🖼️  File uploaded: 4ed1b19d-167b-43df-8404-e072e7d5eed8_ak_ISIC_0035348.jpg
+2025-10-24 14:55:26,511 - DermaApp - INFO - 🖼️  File uploaded: 4ed1b19d-167b-43df-8404-e072e7d5eed8_ak_ISIC_0035348.jpg
+2025-10-24 14:55:26,512 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:55:26,512 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 14:55:27,434 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-24 14:55:27,434 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-24 14:55:27,435 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 14:55:27,435 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 15:10:07,993 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 15:10:08,005 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:10:08,005 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:10:08,005 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:10:08,005 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:10:09,551 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 15:10:09,555 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:10:09,555 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:10:09,555 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:10:09,555 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:11:46,258 - DermaApp - INFO - 🖼️  File uploaded: 02f79aaf-6066-470d-9d49-c8f91fb68e84_ak_ISIC_0035608.jpg
+2025-10-24 15:11:46,258 - DermaApp - INFO - 🖼️  File uploaded: 02f79aaf-6066-470d-9d49-c8f91fb68e84_ak_ISIC_0035608.jpg
+2025-10-24 15:11:46,260 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 15:11:46,260 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 15:11:47,284 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (100.0%)
+2025-10-24 15:11:47,284 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (100.0%)
+2025-10-24 15:11:47,284 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 15:11:47,284 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 15:22:37,941 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 15:22:37,947 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:22:37,947 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:22:37,947 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:22:37,947 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:49:44,367 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 15:49:44,380 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:49:44,380 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:49:44,381 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:49:44,381 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:49:45,873 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 15:49:45,877 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:49:45,877 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:49:45,878 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:49:45,878 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:50:58,877 - DermaApp - INFO - 🖼️  File uploaded: 4c5c88ea-bd7c-4077-ace6-f8f00161a200_ak_ISIC_0035119.jpg
+2025-10-24 15:50:58,877 - DermaApp - INFO - 🖼️  File uploaded: 4c5c88ea-bd7c-4077-ace6-f8f00161a200_ak_ISIC_0035119.jpg
+2025-10-24 15:50:58,877 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 15:50:58,877 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 15:50:59,730 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (99.99%)
+2025-10-24 15:50:59,730 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (99.99%)
+2025-10-24 15:50:59,730 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 15:50:59,730 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 15:53:56,948 - DermaApp - INFO - 🖼️  File uploaded: a899c880-622e-4d6b-a112-b7b7b1cf93c2_ak_ISIC_0061327.jpg
+2025-10-24 15:53:56,948 - DermaApp - INFO - 🖼️  File uploaded: a899c880-622e-4d6b-a112-b7b7b1cf93c2_ak_ISIC_0061327.jpg
+2025-10-24 15:53:56,948 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 15:53:56,948 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 15:53:57,799 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-24 15:53:57,799 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-24 15:53:57,799 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 15:53:57,799 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 15:54:13,162 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 15:54:13,168 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:54:13,168 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:54:13,168 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:54:13,168 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:57:03,048 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 15:57:03,053 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:57:03,053 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 15:57:03,053 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:57:03,053 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 15:59:33,691 - DermaApp - INFO - 🖼️  File uploaded: 31c5ee81-1534-4a2d-9309-ee0558cb5a9e_nv_ISIC_0035970.jpg
+2025-10-24 15:59:33,691 - DermaApp - INFO - 🖼️  File uploaded: 31c5ee81-1534-4a2d-9309-ee0558cb5a9e_nv_ISIC_0035970.jpg
+2025-10-24 15:59:33,692 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 15:59:33,692 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 15:59:34,440 - DermaApp - INFO - ✅ Ensemble prediction completed: nv (100.0%)
+2025-10-24 15:59:34,440 - DermaApp - INFO - ✅ Ensemble prediction completed: nv (100.0%)
+2025-10-24 15:59:34,441 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 15:59:34,441 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 16:03:03,156 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 16:03:03,161 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 16:03:03,161 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 16:03:03,162 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 16:03:03,162 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 16:03:04,695 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 16:03:04,700 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 16:03:04,700 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 16:03:04,700 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 16:03:04,700 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 16:03:15,565 - DermaApp - INFO - 🖼️  File uploaded: 55a3dea3-5cf0-45b2-bfbb-cb275ac60d80_ak_ISIC_0035119.jpg
+2025-10-24 16:03:15,565 - DermaApp - INFO - 🖼️  File uploaded: 55a3dea3-5cf0-45b2-bfbb-cb275ac60d80_ak_ISIC_0035119.jpg
+2025-10-24 16:03:15,566 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 16:03:15,566 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 16:03:15,945 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (99.99%)
+2025-10-24 16:03:15,945 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (99.99%)
+2025-10-24 16:03:15,945 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 16:03:15,945 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 16:03:54,014 - DermaApp - INFO - ✅ Ensemble Model initialized successfully
+2025-10-24 16:03:54,019 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 16:03:54,019 - DermaApp - ERROR - Error connecting to MySQL: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+2025-10-24 16:03:54,019 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 16:03:54,019 - DermaApp - INFO - ✅ Database connected successfully
+2025-10-24 16:06:30,614 - DermaApp - INFO - 🖼️  File uploaded: a540e47d-45d1-40f9-aef0-d0c01cda2c47_ak_ISIC_0035119.jpg
+2025-10-24 16:06:30,614 - DermaApp - INFO - 🖼️  File uploaded: a540e47d-45d1-40f9-aef0-d0c01cda2c47_ak_ISIC_0035119.jpg
+2025-10-24 16:06:30,615 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 16:06:30,615 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 16:06:31,052 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (99.99%)
+2025-10-24 16:06:31,052 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (99.99%)
+2025-10-24 16:06:31,052 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 16:06:31,052 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 16:06:57,081 - DermaApp - INFO - 🖼️  File uploaded: eb7e1db0-d4d7-4ef2-92ec-fcfdf8800d35_bcc_ISIC_0035933.jpg
+2025-10-24 16:06:57,081 - DermaApp - INFO - 🖼️  File uploaded: eb7e1db0-d4d7-4ef2-92ec-fcfdf8800d35_bcc_ISIC_0035933.jpg
+2025-10-24 16:06:57,082 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 16:06:57,082 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 16:06:57,842 - DermaApp - INFO - ✅ Ensemble prediction completed: bcc (99.88%)
+2025-10-24 16:06:57,842 - DermaApp - INFO - ✅ Ensemble prediction completed: bcc (99.88%)
+2025-10-24 16:06:57,842 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 16:06:57,842 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 16:09:05,119 - DermaApp - INFO - 🖼️  File uploaded: 607ed49b-1d7c-4312-894d-89a0b424f0da_ak_ISIC_0035553.jpg
+2025-10-24 16:09:05,119 - DermaApp - INFO - 🖼️  File uploaded: 607ed49b-1d7c-4312-894d-89a0b424f0da_ak_ISIC_0035553.jpg
+2025-10-24 16:09:05,120 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 16:09:05,120 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 16:09:05,907 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-24 16:09:05,907 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-24 16:09:05,907 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 16:09:05,907 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 16:16:20,171 - DermaApp - INFO - 🖼️  File uploaded: 8686ed02-982b-453d-a7b1-fb80c18fb7ee_bcc_ISIC_0054401.jpg
+2025-10-24 16:16:20,171 - DermaApp - INFO - 🖼️  File uploaded: 8686ed02-982b-453d-a7b1-fb80c18fb7ee_bcc_ISIC_0054401.jpg
+2025-10-24 16:16:20,172 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 16:16:20,172 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 16:16:21,046 - DermaApp - INFO - ✅ Ensemble prediction completed: bcc (99.99%)
+2025-10-24 16:16:21,046 - DermaApp - INFO - ✅ Ensemble prediction completed: bcc (99.99%)
+2025-10-24 16:16:21,046 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 16:16:21,046 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 16:20:50,334 - DermaApp - INFO - 🖼️  File uploaded: b6f3b767-d0e4-4b64-b088-3389f6a1e3e1_ak_ISIC_0035553.jpg
+2025-10-24 16:20:50,334 - DermaApp - INFO - 🖼️  File uploaded: b6f3b767-d0e4-4b64-b088-3389f6a1e3e1_ak_ISIC_0035553.jpg
+2025-10-24 16:20:50,335 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 16:20:50,335 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-24 16:20:51,250 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-24 16:20:51,250 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-24 16:20:51,250 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-24 16:20:51,250 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 07:10:19,122 - DermaApp - INFO - 🖼️  File uploaded: f306ca55-1f18-4339-8af3-3a27552b1910_ak_ISIC_0035330.jpg
+2025-10-25 07:10:19,122 - DermaApp - INFO - 🖼️  File uploaded: f306ca55-1f18-4339-8af3-3a27552b1910_ak_ISIC_0035330.jpg
+2025-10-25 07:10:19,122 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 07:10:19,122 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 07:10:20,510 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (99.86%)
+2025-10-25 07:10:20,510 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (99.86%)
+2025-10-25 07:10:20,510 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 07:10:20,510 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 07:37:07,391 - DermaApp - INFO - 🖼️  File uploaded: ee5baa87-ca0a-4188-a18c-3f9a79bc46f5_Seborrheic-Keratosis.jpg
+2025-10-25 07:37:07,391 - DermaApp - INFO - 🖼️  File uploaded: ee5baa87-ca0a-4188-a18c-3f9a79bc46f5_Seborrheic-Keratosis.jpg
+2025-10-25 07:37:07,391 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 07:37:07,391 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 07:37:08,809 - DermaApp - INFO - ✅ Ensemble prediction completed: bkl (99.99%)
+2025-10-25 07:37:08,809 - DermaApp - INFO - ✅ Ensemble prediction completed: bkl (99.99%)
+2025-10-25 07:37:08,809 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 07:37:08,809 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 07:42:07,434 - DermaApp - INFO - 🖼️  File uploaded: f3f11aaa-6466-41a3-9029-d7e47643c1c4_ak_ISIC_0035608.jpg
+2025-10-25 07:42:07,434 - DermaApp - INFO - 🖼️  File uploaded: f3f11aaa-6466-41a3-9029-d7e47643c1c4_ak_ISIC_0035608.jpg
+2025-10-25 07:42:07,435 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 07:42:07,435 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 07:42:07,828 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (100.0%)
+2025-10-25 07:42:07,828 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (100.0%)
+2025-10-25 07:42:07,829 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 07:42:07,829 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 07:55:35,313 - DermaApp - INFO - 🖼️  File uploaded: 5a5db00f-7dcd-4dcf-9616-b3e91119908a_ak_ISIC_0035119.jpg
+2025-10-25 07:55:35,313 - DermaApp - INFO - 🖼️  File uploaded: 5a5db00f-7dcd-4dcf-9616-b3e91119908a_ak_ISIC_0035119.jpg
+2025-10-25 07:55:35,314 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 07:55:35,314 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 07:55:35,739 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (99.99%)
+2025-10-25 07:55:35,739 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (99.99%)
+2025-10-25 07:55:35,740 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 07:55:35,740 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 07:56:24,625 - DermaApp - INFO - 🖼️  File uploaded: e67a2edc-7295-4f5e-917b-eaf88ace867c_ak_ISIC_0035348.jpg
+2025-10-25 07:56:24,625 - DermaApp - INFO - 🖼️  File uploaded: e67a2edc-7295-4f5e-917b-eaf88ace867c_ak_ISIC_0035348.jpg
+2025-10-25 07:56:24,626 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 07:56:24,626 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 07:56:25,362 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-25 07:56:25,362 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-25 07:56:25,362 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 07:56:25,362 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 07:57:05,516 - DermaApp - INFO - 🖼️  File uploaded: 44eef5b3-d6e0-471a-aecf-ae2d53eaa2c1_ak_ISIC_0035553.jpg
+2025-10-25 07:57:05,516 - DermaApp - INFO - 🖼️  File uploaded: 44eef5b3-d6e0-471a-aecf-ae2d53eaa2c1_ak_ISIC_0035553.jpg
+2025-10-25 07:57:05,516 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 07:57:05,516 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 07:57:06,235 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-25 07:57:06,235 - DermaApp - INFO - ✅ Ensemble prediction completed: mel (100.0%)
+2025-10-25 07:57:06,235 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 07:57:06,235 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 08:10:41,648 - DermaApp - INFO - 🖼️  File uploaded: d1d1b326-c08d-433a-9f60-fbb890a1efc6_ak_ISIC_0072192.jpg
+2025-10-25 08:10:41,648 - DermaApp - INFO - 🖼️  File uploaded: d1d1b326-c08d-433a-9f60-fbb890a1efc6_ak_ISIC_0072192.jpg
+2025-10-25 08:10:41,648 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 08:10:41,648 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 08:10:42,061 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (100.0%)
+2025-10-25 08:10:42,061 - DermaApp - INFO - ✅ Ensemble prediction completed: akiec (100.0%)
+2025-10-25 08:10:42,061 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 08:10:42,061 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 08:26:15,527 - DermaApp - INFO - 🖼️  File uploaded: 30508283-9fef-48a7-bb23-0f749c295000_20190311_142440000_iOS-scaled.jpg
+2025-10-25 08:26:15,527 - DermaApp - INFO - 🖼️  File uploaded: 30508283-9fef-48a7-bb23-0f749c295000_20190311_142440000_iOS-scaled.jpg
+2025-10-25 08:26:15,528 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 08:26:15,528 - DermaApp - INFO - 🔄 Starting ensemble prediction...
+2025-10-25 08:26:16,338 - DermaApp - INFO - ✅ Ensemble prediction completed: bcc (100.0%)
+2025-10-25 08:26:16,338 - DermaApp - INFO - ✅ Ensemble prediction completed: bcc (100.0%)
+2025-10-25 08:26:16,339 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
+2025-10-25 08:26:16,339 - DermaApp - WARNING - ⚠️  Database save failed: 'DatabaseManager' object has no attribute 'save_diagnosis_result'
