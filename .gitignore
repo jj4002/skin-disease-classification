@@ -1,0 +1,120 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.pytest_cache/
+*.egg-info/
+
+# ==============================
+# AI Model files (quá nặng)
+# ==============================
+*.pth
+*.pt
+*.h5
+*.pkl
+*.onnx
+*.tflite
+*.bin
+*.safetensors
+*.ckpt
+
+# ==============================
+# Jupyter Notebook outputs
+# ==============================
+*.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# ==============================
+# Node.js
+# ==============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+.nyc_output
+.cache
+.parcel-cache
+.eslintcache
+.stylelintcache
+
+# ==============================
+# Build artifacts
+# ==============================
+build/
+dist/
+.next/
+out/
+
+# ==============================
+# Logs
+# ==============================
+logs/
+*.log
+
+# ==============================
+# Environment variables
+# ==============================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ==============================
+# OS generated files
+# ==============================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# IDE files
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.temp
+
+# ==============================
+# AI Model weights (quá nặng - đặt vào backend/weights/)
+# ==============================
+backend/weights/*.pth
+backend/weights/*.pt
+backend/weights/*.h5
+backend/weights/*.bin
+backend/weights/*.onnx
+backend/weights/*.safetensors
+backend/weights/*.ckpt
+backend/weights/*.pkl
+
+# ==============================
+# Uploaded images (user uploads)
+# ==============================
+backend/uploads/*
+!backend/uploads/.gitkeep
